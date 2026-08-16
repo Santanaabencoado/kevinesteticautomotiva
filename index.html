@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kevin Estética Automotiva — Detalhamento premium e agendamento online</title>
+<meta name="description" content="Lavagem detalhada, polimento técnico, vitrificação de pintura e higienização interna. Agende seu horário online." />
+<meta property="og:title" content="Kevin Estética Automotiva — Detalhamento premium e agendamento online" />
+<meta property="og:description" content="Lavagem detalhada, polimento técnico, vitrificação de pintura e higienização interna. Agende seu horário online." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0d1117" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+:root {
+--radius: 0.9rem;
+--background: #0d1117;
+--foreground: #f7f7f8;
+--card: #151922;
+--card-foreground: #f7f7f8;
+--primary: #3b82f6;
+--primary-foreground: #020617;
+--secondary: #1f2937;
+--secondary-foreground: #f7f7f8;
+--muted: #1f2937;
+--muted-foreground: #9ca3af;
+--border: rgba(255, 255, 255, 0.1);
+--input: rgba(255, 255, 255, 0.14);
+--success: #22c55e;
+--error: #ef4444;
+--shadow-glow: 0 0 0 1px rgba(59, 130, 246, 0.35), 0 18px 44px -18px rgba(59, 130, 246, 0.65);
+}
+
+* { box-sizing: border-box; border-color: var(--border); }
+html { scroll-behavior: smooth; }
+body {
+margin: 0;
+font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+background: var(--background);
+color: var(--foreground);
+-webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, h6 { font-family: 'Inter', sans-serif; letter-spacing: -0.02em; margin: 0; }
+
+/* Accessible focus ring everywhere (mouse users keep the clean look, keyboard users always see it) */
+:focus { outline: none; }
+:focus-visible {
+outline: 2px solid var(--primary);
+outline-offset: 3px;
+border-radius: 4px;
+}
+
+/* Skip link */
+.skip-link {
+position: absolute;
+left: 1rem;
+top: -3rem;
+z-index: 200;
+background: var(--primary);
+color: var(--primary-foreground);
+padding: 0.75rem 1.25rem;
+border-radius: 0.75rem;
+font-weight: 600;
+text-decoration: none;
+transition: top 0.2s ease;
+}
+.skip-link:focus { top: 1rem; }
+
+/* Utilities */
+.container { width: 100%; max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+.flex { display: flex; }
+.grid { display: grid; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.text-sm { font-size: 0.875rem; }
+.text-xs { font-size: 0.75rem; }
+.text-primary { color: var(--primary); }
+.text-muted { color: var(--muted-foreground); }
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; }
+.font-medium { font-weight: 500; }
+.uppercase { text-transform: uppercase; }
+.tracking-wide { letter-spacing: 0.1em; }
+.text-center { text-align: center; }
+.rounded-full { border-radius: 9999px; }
+.rounded-xl { border-radius: 0.75rem; }
+.rounded-2xl { border-radius: 1rem; }
+.rounded-3xl { border-radius: 1.5rem; }
+.border { border: 1px solid var(--border); }
+.bg-card { background: var(--card); }
+.bg-primary { background: var(--primary); }
+.text-primary-foreground { color: var(--primary-foreground); }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+.py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+.py-24 { padding-top: 6rem; padding-bottom: 6rem; }
+.mt-1 { margin-top: 0.25rem; }
+.mt-2 { margin-top: 0.5rem; }
+.mt-3 { margin-top: 0.75rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-5 { margin-top: 1.25rem; }
+.mt-8 { margin-top: 2rem; }
+.mt-10 { margin-top: 2.5rem; }
+.mt-12 { margin-top: 3rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-10 { margin-bottom: 2.5rem; }
+.block { display: block; }
+.inline-block { display: inline-block; }
+.inline-flex { display: inline-flex; }
+.w-full { width: 100%; }
+.max-w-2xl { max-width: 42rem; }
+.max-w-3xl { max-width: 48rem; }
+.max-w-6xl { max-width: 72rem; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; white-space: nowrap; }
+
+/* Buttons */
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 0.5rem;
+text-decoration: none;
+cursor: pointer;
+transition: all 0.2s ease;
+font-family: inherit;
+}
+.btn-primary {
+background: var(--primary);
+color: var(--primary-foreground);
+box-shadow: var(--shadow-glow);
+font-weight: 600;
+}
+.btn-primary:hover { filter: brightness(1.1); }
+.btn-primary:active { transform: scale(0.98); }
+.btn-secondary {
+border: 1px solid var(--border);
+background: rgba(21, 25, 34, 0.6);
+color: var(--foreground);
+backdrop-filter: blur(8px);
+}
+.btn-secondary:hover { border-color: rgba(59, 130, 246, 0.5); }
+.btn-ghost {
+border: 1px solid var(--border);
+background: var(--card);
+color: var(--foreground);
+}
+.btn-ghost:hover { border-color: rgba(59, 130, 246, 0.5); }
+
+/* Shine effect */
+.cta-shine {
+position: relative;
+overflow: hidden;
+}
+.cta-shine::after {
+content: "";
+position: absolute;
+inset: 0;
+transform: translateX(-120%) skewX(-20deg);
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent);
+transition: transform 0.7s ease;
+}
+.cta-shine:hover::after { transform: translateX(120%) skewX(-20deg); }
+@media (prefers-reduced-motion: reduce) { .cta-shine::after { display: none; } }
+
+/* Header */
+header {
+position: sticky;
+top: 0;
+z-index: 50;
+border-bottom: 1px solid var(--border);
+background: rgba(13, 17, 23, 0.8);
+backdrop-filter: blur(16px);
+}
+.logo { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; font-size: 0.875rem; text-transform: uppercase; letter-spacing: -0.02em; color: var(--foreground); text-decoration: none; }
+.logo svg { width: 1.25rem; height: 1.25rem; color: var(--primary); }
+.nav-desktop { display: none; align-items: center; gap: 2rem; }
+.nav-desktop a { font-size: 0.875rem; color: var(--muted-foreground); text-decoration: none; transition: color 0.2s; }
+.nav-desktop a:hover { color: var(--foreground); }
+.menu-btn { display: block; background: none; border: none; color: var(--foreground); cursor: pointer; padding: 0.375rem; border-radius: 0.5rem; }
+.menu-btn:hover { background: var(--secondary); }
+.nav-mobile { display: none; border-top: 1px solid var(--border); background: var(--background); padding: 1rem 1.25rem; }
+.nav-mobile.active { display: block; }
+.nav-mobile a { display: block; padding: 0.75rem 0; color: var(--muted-foreground); text-decoration: none; }
+.nav-mobile .btn-primary { display: block; text-align: center; margin-top: 0.5rem; }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero-bg {
+position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.45;
+}
+.hero-overlay {
+position: absolute; inset: 0;
+background: linear-gradient(to bottom, rgba(13,17,23,0.85), rgba(13,17,23,0.7), var(--background));
+}
+.hero-content { position: relative; padding: 6rem 1.25rem; }
+.badge {
+display: inline-flex; align-items: center; gap: 0.5rem;
+border: 1px solid rgba(59, 130, 246, 0.4); background: rgba(59, 130, 246, 0.1);
+padding: 0.25rem 0.75rem; border-radius: 9999px;
+font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em;
+color: var(--primary);
+}
+.hero h1 { font-size: 2.25rem; line-height: 1.05; font-weight: 800; }
+.hero p { font-size: 1rem; line-height: 1.6; color: var(--muted-foreground); max-width: 36rem; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: 28rem; margin-top: 3rem; }
+.stats .value { font-size: 1.5rem; font-weight: 700; }
+.stats .label { font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-foreground); }
+
+/* Sections */
+.section-title { font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--primary); }
+.section h2 { font-size: 1.875rem; font-weight: 700; line-height: 1.1; }
+.section p { color: var(--muted-foreground); line-height: 1.6; }
+
+/* Services */
+.services-grid { display: grid; gap: 1rem; margin-top: 3rem; }
+.service-card {
+border: 1px solid var(--border); background: var(--card); border-radius: 1rem; padding: 1.5rem;
+transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.service-card:hover, .service-card:focus-within {
+transform: translateY(-4px);
+border-color: rgba(59, 130, 246, 0.45);
+box-shadow: 0 22px 50px -26px rgba(59, 130, 246, 0.35);
+}
+.service-icon {
+display: inline-flex; align-items: center; justify-content: center;
+width: 2.75rem; height: 2.75rem; border: 1px solid rgba(59,130,246,0.3); background: rgba(59,130,246,0.1); border-radius: 0.75rem;
+}
+.service-icon svg { width: 1.25rem; height: 1.25rem; color: var(--primary); }
+
+/* Gallery */
+.gallery-section { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: rgba(21,25,34,0.3); }
+.gallery-grid {
+display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 2.5rem;
+grid-auto-rows: 160px;
+}
+.gallery-item {
+overflow: hidden; border: 1px solid var(--border); border-radius: 1rem;
+transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.gallery-item:hover {
+transform: translateY(-4px);
+border-color: rgba(59, 130, 246, 0.45);
+box-shadow: 0 22px 50px -26px rgba(59, 130, 246, 0.35);
+}
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery-item.span-2 { grid-row: span 2; }
+
+/* Booking */
+.wizard {
+border: 1px solid var(--border); background: rgba(21,25,34,0.7); border-radius: 1.5rem; padding: 1.25rem;
+backdrop-filter: blur(8px);
+scroll-margin-top: 5.5rem;
+}
+
+/* Stepper */
+.stepper { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-bottom: 0.75rem; position: relative; }
+.step { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center; }
+.step-circle-btn {
+width: 2.5rem; height: 2.5rem; border-radius: 9999px; border: 1px solid var(--border); background: var(--secondary);
+display: flex; align-items: center; justify-content: center; transition: all 0.2s; cursor: pointer; padding: 0;
+color: var(--muted-foreground);
+}
+.step-circle-btn svg { width: 1rem; height: 1rem; }
+.step-circle-btn.done { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+.step-circle-btn.current { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(59,130,246,0.25); color: var(--foreground); }
+.step-circle-btn:hover { border-color: rgba(59,130,246,0.6); }
+.step-label { font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-foreground); }
+.step-label.current-label { color: var(--foreground); font-weight: 600; }
+
+.stepper-progress { height: 4px; background: var(--secondary); border-radius: 9999px; overflow: hidden; margin-bottom: 2rem; }
+.stepper-progress-fill { height: 100%; width: 0%; background: var(--primary); border-radius: 9999px; transition: width 0.4s cubic-bezier(0.16,1,0.3,1); }
+
+.step-fieldset { border: none; padding: 0; margin: 0 0 2rem 0; scroll-margin-top: 5.5rem; }
+.step-title { font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.4rem; }
+.required-dot { color: var(--primary); }
+.pill-group { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pill {
+border: 1px solid var(--border); background: var(--secondary); color: var(--muted-foreground);
+padding: 0.5rem 1rem; border-radius: 9999px; font-size: 0.875rem; cursor: pointer; transition: all 0.2s;
+font-family: inherit;
+}
+.pill:hover { border-color: rgba(59,130,246,0.5); color: var(--foreground); }
+.pill[aria-checked="true"] { border-color: var(--primary); background: rgba(59,130,246,0.15); color: var(--foreground); font-weight: 600; }
+
+.field-error {
+display: none;
+align-items: center;
+gap: 0.4rem;
+color: var(--error);
+font-size: 0.8125rem;
+margin-top: 0.6rem;
+}
+.field-error.show { display: flex; }
+.field-error svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+.step-fieldset.has-error .step-title { color: var(--error); }
+
+.calendar-box { border: 1px solid var(--border); background: rgba(31,41,55,0.4); border-radius: 1rem; padding: 1rem; }
+.calendar-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
+.calendar-header button {
+background: none; border: 1px solid var(--border); color: var(--muted-foreground); border-radius: 9999px;
+padding: 0.375rem; cursor: pointer; transition: all 0.2s;
+}
+.calendar-header button:hover:not(:disabled) { color: var(--foreground); border-color: rgba(59,130,246,0.5); }
+.calendar-header button:disabled { opacity: 0.35; cursor: not-allowed; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.25rem; }
+.calendar-day-header { text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; color: var(--muted-foreground); padding: 0.25rem 0; }
+.calendar-day {
+aspect-ratio: 1; border: 1px solid transparent; border-radius: 0.5rem; background: transparent;
+color: var(--foreground); font-size: 0.875rem; cursor: pointer; transition: all 0.2s; font-family: inherit;
+position: relative;
+}
+.calendar-day:hover:not(:disabled) { background: rgba(59,130,246,0.15); }
+.calendar-day:disabled { color: rgba(156,163,175,0.35); cursor: not-allowed; }
+.calendar-day.today:not(.selected)::after {
+content: ""; position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%);
+width: 4px; height: 4px; border-radius: 9999px; background: var(--primary);
+}
+.calendar-day.selected { background: var(--primary); color: var(--primary-foreground); font-weight: 600; }
+.calendar-day.full:not(.selected) { color: var(--error); }
+.calendar-day.full:not(.selected)::before {
+content: ""; position: absolute; top: 4px; left: 50%; transform: translateX(-50%);
+width: 4px; height: 4px; border-radius: 9999px; background: var(--error);
+}
+.calendar-legend { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.75rem; font-size: 0.75rem; color: var(--muted-foreground); }
+.calendar-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.legend-dot { width: 6px; height: 6px; border-radius: 9999px; background: var(--primary); display: inline-block; }
+.legend-dot.error-dot { background: var(--error); }
+
+.time-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+.time-slot {
+border: 1px solid var(--border); background: var(--secondary); color: var(--muted-foreground);
+padding: 0.625rem; border-radius: 0.75rem; font-family: 'JetBrains Mono', monospace; font-size: 0.875rem;
+cursor: pointer; transition: all 0.2s;
+}
+.time-slot:hover:not(:disabled) { border-color: rgba(59,130,246,0.5); color: var(--foreground); }
+.time-slot[aria-checked="true"] { border-color: var(--primary); background: rgba(59,130,246,0.15); color: var(--foreground); font-weight: 600; }
+.time-slot:disabled { opacity: 0.3; cursor: not-allowed; text-decoration: line-through; }
+.time-slot.booked:disabled { opacity: 0.45; border-color: rgba(239,68,68,0.35); }
+.time-hint { font-size: 0.75rem; color: var(--muted-foreground); margin-top: 0.75rem; }
+
+.form-input {
+width: 100%; border: 1px solid var(--input); background: rgba(31,41,55,0.6);
+border-radius: 0.75rem; padding: 0.875rem 1rem; color: var(--foreground); font-size: 0.875rem;
+outline: none; transition: border-color 0.2s; font-family: inherit;
+}
+.form-input::placeholder { color: var(--muted-foreground); }
+.form-input:focus { border-color: var(--primary); }
+.form-input[aria-invalid="true"] { border-color: var(--error); }
+.form-label { display: block; font-size: 0.75rem; color: var(--muted-foreground); margin-bottom: 0.375rem; }
+.form-row { display: grid; gap: 0.75rem; grid-template-columns: 1fr; }
+
+.summary-box { border: 1px solid var(--border); background: rgba(31,41,55,0.4); border-radius: 1rem; padding: 1rem; }
+.summary-label { font-family: 'JetBrains Mono', monospace; font-size: 0.625rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted-foreground); }
+.summary-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+.summary-edit {
+background: none; border: 1px solid var(--border); color: var(--muted-foreground); font-size: 0.75rem;
+padding: 0.35rem 0.75rem; border-radius: 9999px; cursor: pointer; font-family: inherit; transition: all 0.2s;
+}
+.summary-edit:hover { color: var(--foreground); border-color: rgba(59,130,246,0.5); }
+.submit-btn { width: 100%; margin-top: 1rem; padding: 1rem; font-size: 1rem; border: none; border-radius: 9999px; }
+.submit-btn.is-loading { opacity: 0.8; cursor: progress; }
+.spinner {
+width: 1.1rem; height: 1.1rem; border-radius: 9999px; border: 2px solid rgba(2,6,23,0.35);
+border-top-color: var(--primary-foreground); animation: spin 0.7s linear infinite; display: none;
+}
+.submit-btn.is-loading .spinner { display: inline-block; }
+.submit-btn.is-loading .btn-check { display: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 1.4s; } }
+
+.testimonial { border-top: 1px solid var(--border); background: rgba(21,25,34,0.3); }
+
+/* Footer */
+footer { border-top: 1px solid var(--border); }
+.footer-grid { display: grid; gap: 2.5rem; padding: 4rem 1.25rem; }
+.footer-col p { color: var(--muted-foreground); line-height: 1.6; font-size: 0.875rem; }
+.footer-link { display: flex; align-items: center; gap: 0.5rem; border: 1px solid var(--border); background: var(--card); padding: 0.75rem 1.25rem; border-radius: 9999px; color: var(--foreground); text-decoration: none; font-size: 0.875rem; transition: border-color 0.2s; }
+.footer-link:hover { border-color: rgba(59,130,246,0.5); }
+.footer-link svg { width: 1rem; height: 1rem; color: var(--primary); }
+
+/* Floating CTA */
+.floating-cta {
+position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 40;
+display: flex; align-items: center; justify-content: center;
+padding: 1rem; font-size: 1rem;
+}
+.mobile-spacer { height: 5rem; }
+
+/* Reveal animations */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+@media (min-width: 640px) {
+.hero h1 { font-size: 3rem; }
+.hero p { font-size: 1.125rem; }
+.hero-content { padding: 8rem 1.25rem; }
+.stats .value { font-size: 2rem; }
+.section h2 { font-size: 2.25rem; }
+.gallery-grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 200px; }
+.time-grid { grid-template-columns: repeat(5, 1fr); }
+.form-row { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 768px) {
+.nav-desktop { display: flex; }
+.menu-btn { display: none; }
+.nav-mobile.active { display: none; }
+.floating-cta, .mobile-spacer { display: none; }
+.services-grid { grid-template-columns: repeat(4, 1fr); }
+.footer-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+.reveal { opacity: 1; transform: none; transition: none; }
+html { scroll-behavior: auto; }
+}
+
+/* Toast */
+.toast {
+position: fixed; top: 1rem; left: 50%; transform: translateX(-50%) translateY(-150%);
+z-index: 100; background: var(--card); border: 1px solid var(--border); border-radius: 0.75rem;
+padding: 1rem 1.25rem; box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+transition: transform 0.3s ease; max-width: 90vw; width: max-content;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+.toast.success { border-color: rgba(34,197,94,0.5); }
+.toast.error { border-color: rgba(239,68,68,0.5); }
+.toast-title { font-weight: 600; font-size: 0.875rem; }
+.toast-desc { font-size: 0.75rem; color: var(--muted-foreground); margin-top: 0.25rem; }
+</style>
+</head>
+<body>
+
+<a href="#top" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- Header -->
+<header>
+<div class="container flex items-center justify-between" style="padding-top: 1rem; padding-bottom: 1rem;">
+<a href="#top" class="logo">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"/><path d="M5 15l-1 4 4-1"/><path d="M19 15l1 4-4-1"/></svg>
+<span>Kevin <span class="text-primary">Estética Automotiva</span></span>
+</a>
+<nav class="nav-desktop" aria-label="Navegação principal">
+<a href="#servicos">Serviços</a>
+<a href="#galeria">Galeria</a>
+<a href="#contato">Contato</a>
+<a href="#agendar" class="btn btn-primary rounded-full px-5 py-2 text-sm">Agendar Agora</a>
+</nav>
+<button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
+<svg id="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+</button>
+</div>
+<nav id="mobile-menu" class="nav-mobile" aria-label="Navegação móvel">
+<a href="#servicos" onclick="toggleMenu()">Serviços</a>
+<a href="#galeria" onclick="toggleMenu()">Galeria</a>
+<a href="#contato" onclick="toggleMenu()">Contato</a>
+<a href="#agendar" onclick="toggleMenu()" class="btn btn-primary rounded-full px-5 py-3 text-sm">Agendar Agora</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section id="top" class="hero">
+<img src="fundo.jpeg" alt="Carro esportivo preto recém-polido sob luzes azuis em estúdio de estética automotiva" class="hero-bg" width="1600" height="1200" />
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="container max-w-6xl">
+<div class="max-w-2xl">
+<span class="badge">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="12" height="12" aria-hidden="true"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"/><path d="M5 15l-1 4 4-1"/><path d="M19 15l1 4-4-1"/></svg>
+Detalhamento premium
+</span>
+<h1 class="mt-5">Estética Automotiva de Alta Performance</h1>
+<p class="mt-5">Cuidado extremo e detalhamento focado na perfeição do seu veículo. Recupere o brilho de fábrica.</p>
+<div class="mt-8 flex gap-3" style="flex-wrap: wrap;">
+<a href="#agendar" class="btn btn-primary rounded-full px-7 py-4 cta-shine">Agendar Meu Horário</a>
+<a href="#servicos" class="btn btn-secondary rounded-full px-7 py-4">Ver serviços</a>
+</div>
+<dl class="stats">
+<div><dd class="value">+800</dd><dt class="label">Carros detalhados</dt></div>
+<div><dd class="value">5,0</dd><dt class="label">Nota dos clientes</dt></div>
+<div><dd class="value">7 anos</dd><dt class="label">De experiência</dt></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="section container max-w-6xl py-20">
+<div class="reveal max-w-2xl">
+<span class="section-title">Serviços</span>
+<h2 class="mt-3">Precisão de oficina, acabamento de concessionária</h2>
+<p class="mt-3">Processos técnicos, produtos profissionais e obsessão por detalhe em cada etapa.</p>
+</div>
+<div class="services-grid">
+<article class="reveal service-card">
+<span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>
+<h3 class="mt-5">Lavagem Detalhada</h3>
+<p class="mt-2">Snow foam, luvas de microfibra e secagem sem risco. Cada detalhe, do para-choque ao chassi.</p>
+</article>
+<article class="reveal service-card">
+<span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+<h3 class="mt-5">Polimento Técnico</h3>
+<p class="mt-2">Correção de riscos, hologramas e oxidação com medição de camada. Brilho profundo, uniforme.</p>
+</article>
+<article class="reveal service-card">
+<span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+<h3 class="mt-5">Vitrificação de Pintura</h3>
+<p class="mt-2">Proteção cerâmica de longa duração, efeito hidrofóbico e pintura protegida por anos.</p>
+</article>
+<article class="reveal service-card">
+<span class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.523-4.477 10-10 10S0 15.523 0 10 4.477 0 10 0s10 4.477 10 10z"/><path d="M10 6v8"/><path d="M6 10h8"/></svg></span>
+<h3 class="mt-5">Higienização Interna</h3>
+<p class="mt-2">Extração profunda em bancos, carpetes e teto. Interior renovado, sem odor e sem resíduo.</p>
+</article>
+</div>
+</section>
+
+<!-- Galeria -->
+<section id="galeria" class="gallery-section section py-20">
+<div class="container max-w-6xl">
+<div class="reveal flex items-center justify-between" style="flex-wrap: wrap; gap: 1rem;">
+<div class="max-w-2xl">
+<span class="section-title">Antes &amp; Depois</span>
+<h2 class="mt-3">O resultado fala por si</h2>
+<p class="mt-3">Acompanhe os trabalhos mais recentes direto do nosso Instagram.</p>
+</div>
+<a href="https://www.instagram.com/kevin.estetica.automotiva" target="_blank" rel="noopener noreferrer" class="btn btn-secondary rounded-full px-5 py-3 cta-shine">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+Siga nosso trabalho
+<span class="sr-only">(abre o Instagram em nova aba)</span>
+</a>
+</div>
+<div class="reveal gallery-grid">
+<figure class="gallery-item span-2"><img src="carroespumado.jpeg" alt="Carro coberto de espuma durante lavagem detalhada" loading="lazy" /></figure>
+<figure class="gallery-item"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Gotas de água escorrendo em pintura vitrificada" loading="lazy" /></figure>
+<figure class="gallery-item"><img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?w=800&q=80" alt="Interior de couro higienizado de um veículo premium" loading="lazy" /></figure>
+<figure class="gallery-item span-2"><img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=800&q=80" alt="Polimento técnico sendo aplicado no capô de um carro" loading="lazy" /></figure>
+</div>
+</div>
+</section>
+
+<!-- Agendamento -->
+<section id="agendar" class="section container max-w-3xl py-20">
+<div class="reveal mb-10 text-center">
+<span class="section-title">Agendamento</span>
+<h2 class="mt-3">Reserve seu horário em 4 passos</h2>
+<p class="mt-3">Escolha o serviço, o dia e o horário. Confirmamos tudo pelo WhatsApp.</p>
+</div>
+<div class="reveal">
+<form id="booking-form" class="wizard" novalidate aria-describedby="form-help">
+<p id="form-help" class="sr-only">Preencha as quatro etapas abaixo para confirmar seu agendamento. Você pode tocar em qualquer círculo numerado para pular direto para aquela etapa.</p>
+
+<!-- Stepper -->
+<div class="stepper" role="group" aria-label="Etapas do agendamento">
+<div class="step">
+<button type="button" class="step-circle-btn done" id="step-1-circle" data-target="service-step" aria-label="Ir para etapa 1: Serviço">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+</button>
+<span class="step-label" id="step-1-label">Serviço</span>
+</div>
+<div class="step">
+<button type="button" class="step-circle-btn" id="step-2-circle" data-target="date-step" aria-label="Ir para etapa 2: Data">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+</button>
+<span class="step-label" id="step-2-label">Data</span>
+</div>
+<div class="step">
+<button type="button" class="step-circle-btn" id="step-3-circle" data-target="time-step" aria-label="Ir para etapa 3: Horário">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+</button>
+<span class="step-label" id="step-3-label">Horário</span>
+</div>
+<div class="step">
+<button type="button" class="step-circle-btn" id="step-4-circle" data-target="details-step" aria-label="Ir para etapa 4: Dados">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+</button>
+<span class="step-label" id="step-4-label">Dados</span>
+</div>
+</div>
+<div class="stepper-progress" role="progressbar" aria-label="Progresso do agendamento" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="stepper-progress">
+<div class="stepper-progress-fill" id="stepper-progress-fill"></div>
+</div>
+
+<!-- Step 1 -->
+<fieldset class="step-fieldset" id="service-step">
+<legend class="step-title">1. Escolha o serviço <span class="required-dot" aria-hidden="true">*</span></legend>
+<div class="pill-group" id="service-pills" role="radiogroup" aria-label="Serviço desejado" aria-required="true">
+<button type="button" class="pill" role="radio" aria-checked="false" data-value="Lavagem Detalhada" tabindex="0">Lavagem Detalhada</button>
+<button type="button" class="pill" role="radio" aria-checked="false" data-value="Polimento Técnico" tabindex="-1">Polimento Técnico</button>
+<button type="button" class="pill" role="radio" aria-checked="false" data-value="Vitrificação de Pintura" tabindex="-1">Vitrificação de Pintura</button>
+<button type="button" class="pill" role="radio" aria-checked="false" data-value="Higienização Interna" tabindex="-1">Higienização Interna</button>
+</div>
+<p class="field-error" id="service-error" role="alert">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+Escolha um serviço para continuar.
+</p>
+</fieldset>
+
+<!-- Step 2 -->
+<fieldset class="step-fieldset" id="date-step">
+<legend class="step-title">2. Escolha a data <span class="required-dot" aria-hidden="true">*</span></legend>
+<div class="calendar-box">
+<div class="calendar-header">
+<button type="button" id="prev-month" aria-label="Mês anterior" onclick="changeMonth(-1)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+</button>
+<span id="calendar-month" class="text-sm font-medium" aria-live="polite"></span>
+<button type="button" aria-label="Próximo mês" onclick="changeMonth(1)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+</button>
+</div>
+<div class="calendar-grid" id="calendar-weekdays"></div>
+<div class="calendar-grid" id="calendar-days" role="grid" aria-label="Selecione um dia"></div>
+<div class="calendar-legend">
+<span><span class="legend-dot" aria-hidden="true"></span> Hoje</span>
+<span><span class="legend-dot error-dot" aria-hidden="true"></span> Dia lotado</span>
+<span>Fechado aos domingos</span>
+<span>Sábados até 13h</span>
+</div>
+</div>
+<p class="field-error" id="date-error" role="alert">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+Escolha um dia para continuar.
+</p>
+</fieldset>
+
+<!-- Step 3 -->
+<fieldset class="step-fieldset" id="time-step">
+<legend class="step-title">3. Escolha o horário <span class="required-dot" aria-hidden="true">*</span></legend>
+<div class="time-grid" id="time-grid" role="radiogroup" aria-label="Horário desejado" aria-required="true">
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="08:00" tabindex="0">08:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="09:00" tabindex="-1">09:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="10:00" tabindex="-1">10:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="11:00" tabindex="-1">11:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="13:00" tabindex="-1">13:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="14:00" tabindex="-1">14:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="15:00" tabindex="-1">15:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="16:00" tabindex="-1">16:00</button>
+<button type="button" class="time-slot" role="radio" aria-checked="false" data-value="17:00" tabindex="-1">17:00</button>
+</div>
+<p class="time-hint" id="time-hint" aria-live="polite">Selecione uma data para ver os horários daquele dia.</p>
+<p class="field-error" id="time-error" role="alert">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+Escolha um horário para continuar.
+</p>
+</fieldset>
+
+<!-- Step 4 -->
+<fieldset class="step-fieldset" id="details-step">
+<legend class="step-title">4. Seus dados <span class="required-dot" aria-hidden="true">*</span></legend>
+<div class="grid gap-3" style="grid-template-columns: 1fr;">
+<div class="form-row">
+<div>
+<label for="name" class="form-label">Nome completo</label>
+<input type="text" id="name" name="name" class="form-input" placeholder="Seu nome" autocomplete="name" aria-required="true" />
+</div>
+<div>
+<label for="phone" class="form-label">WhatsApp</label>
+<input type="tel" id="phone" name="phone" class="form-input" inputmode="tel" placeholder="(33) 99999-9999" autocomplete="tel" maxlength="15" aria-required="true" />
+</div>
+</div>
+<div>
+<label for="car" class="form-label">Modelo do veículo</label>
+<input type="text" id="car" name="car" class="form-input" placeholder="Ex.: Civic Touring 2022 — preto" autocomplete="off" aria-required="true" />
+</div>
+</div>
+<p class="field-error" id="details-error" role="alert">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+Preencha nome, WhatsApp e veículo para confirmar.
+</p>
+</fieldset>
+
+<!-- Summary -->
+<div class="summary-box">
+<div class="summary-row">
+<div>
+<p class="summary-label">Resumo</p>
+<p class="mt-1 text-sm" id="summary-text">Serviço · Data · Horário</p>
+</div>
+<button type="button" class="summary-edit" onclick="goToStep('service-step')">Alterar</button>
+</div>
+</div>
+
+<button type="submit" id="submit-btn" class="btn btn-primary submit-btn cta-shine">
+<span class="spinner" aria-hidden="true"></span>
+<svg class="btn-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+<span id="submit-btn-label">Confirmar Agendamento</span>
+</button>
+<p class="mt-3 text-center text-xs text-muted">Você será direcionado ao WhatsApp com os dados já preenchidos.</p>
+</form>
+</div>
+</section>
+
+<!-- Depoimento -->
+<section class="testimonial py-16">
+<div class="reveal container max-w-3xl text-center">
+<div class="flex justify-center gap-1" aria-hidden="true">
+<svg class="text-primary" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg class="text-primary" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg class="text-primary" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg class="text-primary" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<svg class="text-primary" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+<span class="sr-only">Avaliação 5 de 5 estrelas</span>
+</div>
+<blockquote class="mt-5 text-lg" style="line-height: 1.6;">"Levei meu carro para polimento e vitrificação. Voltou melhor do que quando saiu da concessionária. Serviço impecável e atendimento nota 10."</blockquote>
+<p class="mt-4 section-title">Cliente Kevin Estética Automotiva</p>
+</div>
+</section>
+
+<!-- Footer -->
+<footer id="contato">
+<div class="footer-grid container max-w-6xl">
+<div>
+<a href="#top" class="logo">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"/><path d="M5 15l-1 4 4-1"/><path d="M19 15l1 4-4-1"/></svg>
+<span>Kevin <span class="text-primary">Estética Automotiva</span></span>
+</a>
+<p class="mt-4">Detalhamento automotivo de alta performance. Seu carro tratado como peça de coleção.</p>
+</div>
+<div class="footer-col">
+<p class="section-title">Contato</p>
+<p class="mt-4 flex gap-2">
+<svg class="text-primary" style="flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>R. João Pereira Neves, 28 — São Cristóvão, Gov. Valadares - MG, 35050-090</span>
+</p>
+<p class="mt-2 flex gap-2">
+<svg class="text-primary" style="flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+<span>Seg a Sex 08h–18h · Sáb 08h–13h</span>
+</p>
+</div>
+<div>
+<p class="section-title">Fale com a gente</p>
+<a href="https://wa.me/553398623671?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Kevin%20Est%C3%A9tica%20Automotiva." target="_blank" rel="noopener noreferrer" class="footer-link mt-4">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+WhatsApp direto
+<span class="sr-only">(abre o WhatsApp em nova aba)</span>
+</a>
+<a href="https://www.instagram.com/kevin.estetica.automotiva" target="_blank" rel="noopener noreferrer" class="footer-link mt-2">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+@kevin.estetica.automotiva
+<span class="sr-only">(abre o Instagram em nova aba)</span>
+</a>
+</div>
+</div>
+<div class="border-t text-center py-6 text-xs text-muted" style="font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.1em;">
+© <span id="year"></span> Kevin Estética Automotiva
+</div>
+</footer>
+
+<!-- Mobile floating CTA -->
+<a href="#agendar" class="btn btn-primary floating-cta cta-shine">Agendar Meu Horário</a>
+<div class="mobile-spacer"></div>
+
+<!-- Toast (live region so screen readers announce it) -->
+<div id="toast" class="toast" role="status" aria-live="polite">
+<div class="toast-title" id="toast-title"></div>
+<div class="toast-desc" id="toast-desc"></div>
+</div>
+
+<script>
+// Data
+const WHATSAPP_NUMBER = '553398623671';
+const MONTHS = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const WEEKDAY_LABELS = ['D','S','T','Q','Q','S','S'];
+const WEEKDAY_FULL = ['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+const SATURDAY_CUTOFF = '13:00';
+const ALL_TIME_SLOTS = ['08:00','09:00','10:00','11:00','13:00','14:00','15:00','16:00','17:00'];
+
+// ---------------------------------------------------------------
+// REGRA DE AGENDAMENTO: nenhum horário pode se repetir no mesmo dia.
+// Os agendamentos confirmados ficam salvos no localStorage do navegador,
+// em formato JSON, na chave abaixo.
+// ---------------------------------------------------------------
+const BOOKINGS_STORAGE_KEY = 'kevin_estetica_bookings';
+
+/** Lê a lista de agendamentos salvos no localStorage. Retorna sempre um array. */
+function getBookings() {
+try {
+const raw = localStorage.getItem(BOOKINGS_STORAGE_KEY);
+const parsed = raw ? JSON.parse(raw) : [];
+return Array.isArray(parsed) ? parsed : [];
+} catch (err) {
+console.error('Não foi possível ler os agendamentos salvos:', err);
+return [];
+}
+}
+
+/** Sobrescreve a lista completa de agendamentos no localStorage. */
+function saveBookingsList(list) {
+try {
+localStorage.setItem(BOOKINGS_STORAGE_KEY, JSON.stringify(list));
+} catch (err) {
+console.error('Não foi possível salvar o agendamento:', err);
+}
+}
+
+/** Converte um objeto Date em uma chave de data estável "AAAA-MM-DD" (sem depender de fuso/hora). */
+function dateKey(d) {
+const y = d.getFullYear();
+const m = String(d.getMonth() + 1).padStart(2, '0');
+const day = String(d.getDate()).padStart(2, '0');
+return `${y}-${m}-${day}`;
+}
+
+/** Verifica se já existe um agendamento salvo para essa data + horário. */
+function isSlotTaken(date, time) {
+if (!date || !time) return false;
+const key = dateKey(date);
+return getBookings().some(b => b.dateKey === key && b.time === time);
+}
+
+/** Retorna quantos horários (do total possível) já estão ocupados num dia. */
+function countTakenSlotsForDate(date) {
+const key = dateKey(date);
+const taken = new Set(getBookings().filter(b => b.dateKey === key).map(b => b.time));
+return taken.size;
+}
+
+/** Grava um novo agendamento confirmado no localStorage. */
+function addBooking({ date, time, service, name, phone, car }) {
+const list = getBookings();
+list.push({
+dateKey: dateKey(date),
+dateLabel: formatDate(date),
+time,
+service,
+name,
+phone,
+car,
+createdAt: new Date().toISOString()
+});
+saveBookingsList(list);
+}
+
+// State
+let state = {
+service: null,
+date: null,
+time: null,
+cursor: new Date(),
+name: '',
+phone: '',
+car: ''
+};
+const today = new Date(); today.setHours(0,0,0,0);
+const minMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+
+// ---------- Menu ----------
+function toggleMenu() {
+const menu = document.getElementById('mobile-menu');
+const btn = document.querySelector('.menu-btn');
+const isOpen = menu.classList.toggle('active');
+btn.setAttribute('aria-expanded', String(isOpen));
+btn.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+}
+
+// ---------- Reveal animations ----------
+function initReveal() {
+const items = document.querySelectorAll('.reveal');
+if (!('IntersectionObserver' in window)) {
+items.forEach(el => el.classList.add('visible'));
+return;
+}
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('visible');
+observer.unobserve(entry.target);
+}
+});
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+items.forEach(el => observer.observe(el));
+}
+
+// ---------- Roving-tabindex radiogroup helper (keyboard: arrow keys move + select) ----------
+function initRadioGroup(container, onSelect) {
+const options = Array.from(container.querySelectorAll('[role="radio"]'));
+function selectOption(opt, moveFocus) {
+options.forEach(o => { o.setAttribute('aria-checked', 'false'); o.tabIndex = -1; });
+opt.setAttribute('aria-checked', 'true');
+opt.tabIndex = 0;
+if (moveFocus) opt.focus();
+onSelect(opt.dataset.value, opt);
+}
+options.forEach((opt, idx) => {
+opt.addEventListener('click', () => selectOption(opt, false));
+opt.addEventListener('keydown', e => {
+const enabledOptions = options.filter(o => !o.disabled);
+const currentIdx = enabledOptions.indexOf(opt);
+if (['ArrowRight','ArrowDown'].includes(e.key)) {
+e.preventDefault();
+const next = enabledOptions[(currentIdx + 1) % enabledOptions.length];
+selectOption(next, true);
+} else if (['ArrowLeft','ArrowUp'].includes(e.key)) {
+e.preventDefault();
+const prev = enabledOptions[(currentIdx - 1 + enabledOptions.length) % enabledOptions.length];
+selectOption(prev, true);
+} else if (e.key === ' ' || e.key === 'Enter') {
+e.preventDefault();
+selectOption(opt, false);
+}
+});
+});
+container._selectValue = (value) => {
+const opt = options.find(o => o.dataset.value === value && !o.disabled);
+if (opt) selectOption(opt, false);
+};
+container._clearSelection = () => {
+options.forEach(o => { o.setAttribute('aria-checked', 'false'); });
+};
+}
+
+// ---------- Service selection ----------
+const servicePills = document.getElementById('service-pills');
+initRadioGroup(servicePills, (value) => {
+state.service = value;
+clearFieldError('service-step');
+updateStepper();
+updateSummary();
+});
+
+// ---------- Calendar ----------
+function startOfDay(d) { const x = new Date(d); x.setHours(0,0,0,0); return x; }
+function formatDate(d) { return d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' }); }
+function formatDateLong(d) { return d.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }); }
+function isSameDay(a, b) { return a && b && startOfDay(a).getTime() === startOfDay(b).getTime(); }
+
+function changeMonth(delta) {
+const next = new Date(state.cursor.getFullYear(), state.cursor.getMonth() + delta, 1);
+if (next < minMonth) return;
+state.cursor = next;
+renderCalendar();
+}
+
+/** Retorna quantos horários do dia ainda continuam disponíveis, considerando regra de sábado + agendamentos já feitos. */
+function getAvailableSlotCountForDate(day) {
+const isSaturday = day.getDay() === 6;
+const possible = isSaturday ? ALL_TIME_SLOTS.filter(t => t <= SATURDAY_CUTOFF) : ALL_TIME_SLOTS;
+const taken = new Set(getBookings().filter(b => b.dateKey === dateKey(day)).map(b => b.time));
+return possible.filter(t => !taken.has(t)).length;
+}
+
+function renderCalendar() {
+document.getElementById('calendar-month').textContent = `${MONTHS[state.cursor.getMonth()]} ${state.cursor.getFullYear()}`;
+document.getElementById('prev-month').disabled =
+(state.cursor.getFullYear() === minMonth.getFullYear() && state.cursor.getMonth() === minMonth.getMonth());
+
+const weekdaysEl = document.getElementById('calendar-weekdays');
+weekdaysEl.innerHTML = '';
+WEEKDAY_LABELS.forEach(d => {
+const el = document.createElement('div');
+el.className = 'calendar-day-header';
+el.textContent = d;
+el.setAttribute('aria-hidden', 'true');
+weekdaysEl.appendChild(el);
+});
+
+const daysEl = document.getElementById('calendar-days');
+daysEl.innerHTML = '';
+const first = new Date(state.cursor.getFullYear(), state.cursor.getMonth(), 1);
+const total = new Date(state.cursor.getFullYear(), state.cursor.getMonth() + 1, 0).getDate();
+
+for (let i = 0; i < first.getDay(); i++) {
+const spacer = document.createElement('div');
+spacer.setAttribute('aria-hidden', 'true');
+daysEl.appendChild(spacer);
+}
+
+for (let i = 1; i <= total; i++) {
+const day = new Date(state.cursor.getFullYear(), state.cursor.getMonth(), i);
+const btn = document.createElement('button');
+btn.type = 'button';
+btn.className = 'calendar-day';
+btn.textContent = i;
+
+const isPast = startOfDay(day) < today;
+const isSunday = day.getDay() === 0;
+const isFull = !isPast && !isSunday && getAvailableSlotCountForDate(day) === 0;
+const disabled = isPast || isSunday || isFull;
+
+let label = `${i} de ${MONTHS[state.cursor.getMonth()]}, ${WEEKDAY_FULL[day.getDay()]}`;
+if (isPast) { btn.title = 'Data já passou'; label += ' — indisponível, data já passou'; }
+else if (isSunday) { btn.title = 'Fechado aos domingos'; label += ' — fechado aos domingos'; }
+else if (isFull) { btn.title = 'Todos os horários deste dia já foram reservados'; label += ' — dia lotado, sem horários disponíveis'; }
+btn.setAttribute('aria-label', label);
+
+if (disabled) btn.disabled = true;
+if (isFull) btn.classList.add('full');
+if (isSameDay(today, day)) btn.classList.add('today');
+if (state.date && isSameDay(state.date, day)) {
+btn.classList.add('selected');
+btn.setAttribute('aria-current', 'date');
+}
+
+btn.addEventListener('click', () => {
+state.date = day;
+clearFieldError('date-step');
+renderCalendar();
+updateTimeAvailability();
+updateStepper();
+updateSummary();
+focusFieldset('time-step', false);
+});
+daysEl.appendChild(btn);
+}
+}
+
+// ---------- Time selection ----------
+const timeGrid = document.getElementById('time-grid');
+initRadioGroup(timeGrid, (value) => {
+state.time = value;
+clearFieldError('time-step');
+updateStepper();
+updateSummary();
+});
+
+function updateTimeAvailability() {
+const hint = document.getElementById('time-hint');
+const buttons = Array.from(timeGrid.querySelectorAll('.time-slot'));
+if (!state.date) {
+buttons.forEach(b => { b.disabled = false; b.classList.remove('booked'); b.title = ''; });
+hint.textContent = 'Selecione uma data para ver os horários daquele dia.';
+return;
+}
+const isSaturday = state.date.getDay() === 6;
+let firstEnabled = null;
+buttons.forEach(b => {
+const outsideHours = isSaturday && b.dataset.value > SATURDAY_CUTOFF;
+const alreadyBooked = isSlotTaken(state.date, b.dataset.value);
+const isBlocked = outsideHours || alreadyBooked;
+
+b.disabled = isBlocked;
+b.classList.toggle('booked', alreadyBooked && !outsideHours);
+
+if (outsideHours) b.title = 'Fechado aos sábados após 13h';
+else if (alreadyBooked) b.title = 'Este horário já foi reservado por outro cliente';
+else b.title = '';
+
+if (!isBlocked && firstEnabled === null) firstEnabled = b;
+});
+// Roving tabindex: keep exactly one enabled option focusable
+buttons.forEach(b => { b.tabIndex = -1; });
+const checked = buttons.find(b => b.getAttribute('aria-checked') === 'true' && !b.disabled);
+(checked || firstEnabled || buttons[0]).tabIndex = 0;
+
+if (firstEnabled === null) {
+hint.textContent = `Não há mais horários disponíveis para ${formatDateLong(state.date)}. Escolha outra data.`;
+} else {
+hint.textContent = isSaturday
+? 'Aos sábados atendemos até às 13h.'
+: `Horários disponíveis para ${formatDateLong(state.date)}.`;
+}
+
+// Se o horário escolhido anteriormente deixou de ser válido para esta data
+// (fora do expediente de sábado OU já ocupado por outro agendamento), limpa a seleção.
+if (state.time) {
+const outsideHours = isSaturday && state.time > SATURDAY_CUTOFF;
+const alreadyBooked = isSlotTaken(state.date, state.time);
+if (outsideHours || alreadyBooked) {
+state.time = null;
+timeGrid._clearSelection();
+updateSummary();
+showToast(
+'error',
+'Horário indisponível',
+alreadyBooked
+? 'Esse horário já foi reservado por outro cliente. Escolha outro, por favor.'
+: 'Esse horário não existe aos sábados. Escolha outro, por favor.'
+);
+}
+}
+}
+
+// ---------- Phone mask ----------
+function maskPhone(value) {
+const digits = value.replace(/\D/g, '').slice(0, 11);
+if (digits.length <= 2) return digits.replace(/^(\d{0,2})/, '($1');
+if (digits.length <= 7) return digits.replace(/^(\d{2})(\d{0,5})/, '($1) $2');
+return digits.replace(/^(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+}
+const phoneInput = document.getElementById('phone');
+phoneInput.addEventListener('input', e => {
+e.target.value = maskPhone(e.target.value);
+state.phone = e.target.value;
+clearFieldError('details-step');
+updateSummary();
+});
+
+// ---------- Other form inputs ----------
+document.getElementById('name').addEventListener('input', e => { state.name = e.target.value; clearFieldError('details-step'); updateSummary(); });
+document.getElementById('car').addEventListener('input', e => { state.car = e.target.value; clearFieldError('details-step'); updateSummary(); });
+
+// ---------- Stepper navigation ----------
+document.querySelectorAll('.step-circle-btn').forEach(btn => {
+btn.addEventListener('click', () => goToStep(btn.dataset.target));
+});
+
+function goToStep(fieldsetId) { focusFieldset(fieldsetId, true); }
+
+function focusFieldset(fieldsetId, moveFocus) {
+const el = document.getElementById(fieldsetId);
+if (!el) return;
+el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+if (moveFocus) {
+const focusable = el.querySelector('[role="radio"], input, button');
+if (focusable) setTimeout(() => focusable.focus(), 350);
+}
+}
+
+function updateStepper() {
+const doneFlags = [
+!!state.service,
+!!state.date,
+!!state.time,
+!!(state.service && state.date && state.time && state.name.trim() && state.phone.trim() && state.car.trim())
+];
+const completedCount = doneFlags.filter(Boolean).length;
+for (let i = 0; i < 4; i++) {
+const circle = document.getElementById(`step-${i+1}-circle`);
+circle.classList.toggle('done', doneFlags[i]);
+}
+document.getElementById('stepper-progress-fill').style.width = `${(completedCount / 4) * 100}%`;
+document.getElementById('stepper-progress').setAttribute('aria-valuenow', String(Math.round((completedCount / 4) * 100)));
+}
+
+// Highlight the step currently in view as "current"
+function initCurrentStepTracking() {
+const fieldsets = ['service-step', 'date-step', 'time-step', 'details-step'];
+if (!('IntersectionObserver' in window)) return;
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+const idx = fieldsets.indexOf(entry.target.id);
+fieldsets.forEach((id, i) => {
+const circle = document.getElementById(`step-${i+1}-circle`);
+const label = document.getElementById(`step-${i+1}-label`);
+circle.classList.toggle('current', i === idx);
+label.classList.toggle('current-label', i === idx);
+});
+}
+});
+}, { threshold: 0.5, rootMargin: '-15% 0px -50% 0px' });
+fieldsets.forEach(id => { const el = document.getElementById(id); if (el) observer.observe(el); });
+}
+
+function updateSummary() {
+const text = `${state.service || 'Serviço'} · ${state.date ? formatDate(state.date) : 'Data'} · ${state.time || 'Horário'}`;
+document.getElementById('summary-text').textContent = text;
+}
+
+// ---------- Validation & errors ----------
+function showFieldError(fieldsetId) {
+const fieldset = document.getElementById(fieldsetId);
+fieldset.classList.add('has-error');
+const errorId = fieldsetId.replace('-step', '-error');
+const errorEl = document.getElementById(errorId);
+if (errorEl) errorEl.classList.add('show');
+}
+function clearFieldError(fieldsetId) {
+const fieldset = document.getElementById(fieldsetId);
+fieldset.classList.remove('has-error');
+const errorId = fieldsetId.replace('-step', '-error');
+const errorEl = document.getElementById(errorId);
+if (errorEl) errorEl.classList.remove('show');
+}
+
+function validateAndFocusFirstError() {
+const checks = [
+{ id: 'service-step', valid: !!state.service },
+{ id: 'date-step', valid: !!state.date },
+{ id: 'time-step', valid: !!state.time },
+{ id: 'details-step', valid: !!(state.name.trim() && state.phone.trim() && state.car.trim()) }
+];
+['service-step','date-step','time-step','details-step'].forEach(clearFieldError);
+const firstInvalid = checks.find(c => !c.valid);
+if (firstInvalid) {
+showFieldError(firstInvalid.id);
+focusFieldset(firstInvalid.id, true);
+return false;
+}
+return true;
+}
+
+// ---------- Submit ----------
+const submitBtn = document.getElementById('submit-btn');
+document.getElementById('booking-form').addEventListener('submit', e => {
+e.preventDefault();
+if (!validateAndFocusFirstError()) {
+showToast('error', 'Faltam informações', 'Complete a etapa destacada para confirmar o agendamento.');
+return;
+}
+
+// Checagem final contra o localStorage: garante que ninguém "roubou" o horário
+// enquanto o cliente preenchia o formulário (ex.: outra aba/outro cliente).
+if (isSlotTaken(state.date, state.time)) {
+showFieldError('time-step');
+updateTimeAvailability();
+renderCalendar();
+showToast('error', 'Horário acabou de ser reservado', 'Outro cliente confirmou esse horário agora. Escolha outro, por favor.');
+focusFieldset('time-step', true);
+return;
+}
+
+submitBtn.classList.add('is-loading');
+submitBtn.disabled = true;
+document.getElementById('submit-btn-label').textContent = 'Enviando...';
+
+// Salva o agendamento no localStorage ANTES de abrir o WhatsApp,
+// para já bloquear esse horário para os próximos clientes.
+addBooking({
+date: state.date,
+time: state.time,
+service: state.service,
+name: state.name.trim(),
+phone: state.phone.trim(),
+car: state.car.trim()
+});
+
+const message = [
+'Olá! Quero agendar na Kevin Estética Automotiva.',
+`Serviço: ${state.service}`,
+`Data: ${formatDate(state.date)}`,
+`Horário: ${state.time}`,
+`Nome: ${state.name.trim()}`,
+`WhatsApp: ${state.phone.trim()}`,
+`Veículo: ${state.car.trim()}`
+].join('\n');
+
+showToast('success', 'Agendamento enviado!', `${state.service} · ${formatDate(state.date)} às ${state.time}`);
+
+setTimeout(() => {
+window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+submitBtn.classList.remove('is-loading');
+submitBtn.disabled = false;
+document.getElementById('submit-btn-label').textContent = 'Confirmar Agendamento';
+
+// Atualiza a grade de horários e o calendário para refletir o novo agendamento salvo.
+updateTimeAvailability();
+renderCalendar();
+}, 700);
+});
+
+// ---------- Toast ----------
+let toastTimeout;
+function showToast(type, title, desc) {
+const toast = document.getElementById('toast');
+document.getElementById('toast-title').textContent = title;
+document.getElementById('toast-desc').textContent = desc;
+toast.className = `toast ${type} show`;
+clearTimeout(toastTimeout);
+toastTimeout = setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+// ---------- Init ----------
+document.getElementById('year').textContent = new Date().getFullYear();
+renderCalendar();
+updateTimeAvailability();
+initReveal();
+initCurrentStepTracking();
+</script>
+</body>
+</html>
